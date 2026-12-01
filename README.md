@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 I study the biology and physiology of Anopheles stephensi at the plant and human feeding interface to identify potential targets for novel vector and parasite control strategies. 
 
 ## Research profile
-🎓 [Google Scholar](https://scholar.google.com/citations?user=fJyK3PEAAAAJ&hl=en) · 🔬 [ResearchGate](https://www.researchgate.net/profile/Ronald-Bentil) 
+🎓 [Google Scholar](https://scholar.google.com/citations?user=fJyK3PEAAAAJ&hl=en) · 
 
 ## Repositories
 | Repository | Description |
