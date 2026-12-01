@@ -14,3 +14,25 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+
+
+**Ronald Bentil *PhD candidate*: GABA signaling, metabolism and malaria transmission**
+📍 USA · 🏫 University of Idaho
+
+· 📫 [email]
+
+## About
+I study the biology and physiology of Anopheles stephensi at the plant and human feeding interface to identify potential targets for novel vector and parasite control strategies. 
+
+## Research profile
+🎓 [Google Scholar](https://scholar.google.com/citations?user=fJyK3PEAAAAJ&hl=en) · 🔬 [ResearchGate](https://www.researchgate.net/profile/Ronald-Bentil) 
+
+## Repositories
+| Repository | Description |
+|---|---|
+| [RNA_seq](https://github.com/ronbentil/RNA_seq) | Exploratory RNA-seq workflow for *Anopheles stephensi* provisioned with serotonin or histamine. It covers Trimmomatic trimming, HISAT2 alignment, SAMtools processing and StringTie quantification on a SLURM cluster, then Excel and GraphPad Prism for differential expression |
+| [STAT-431](https://github.com/ronbentil/STAT-431) | Final project for the STAT 431 statistics course. It applies standard statistical analyses in R to my own research-relevant datasets |
+| [BCB521Portfolio](https://github.com/ronbentil/BCB521Portfolio) | Quarto portfolio website for BCB 521|
+| [BCB504Portfolio](https://github.com/ronbentil/BCB504Portfolio) | Quarto portfolio website for BCB 504|
