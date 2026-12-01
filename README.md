@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 
 
-**Ronald Bentil * PhD candidate**
+
 📍 USA · 🏫 University of Idaho
 · 📫 [bent4061@vandals.uidaho.edu]
 
