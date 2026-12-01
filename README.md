@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 · 📫 [bent4061@vandals.uidaho.edu]
 
 ## About
-I am Ronald Bentil, a fourth-year PhD candidate in Entomology. I study the biology and physiology of Anopheles stephensi at the plant and human feeding interface to identify potential targets for novel vector and parasite control strategies. 
+I am Ronald Bentil, a fourth-year PhD candidate in Entomology. I study the biology and physiology of _Anopheles stephensi_ at the plant and human feeding interface with a focus on how bioactive compounds influence mosquito behavior, physiology, and malaria parasite development, to identify potential targets for novel vector and parasite control strategies. 
 
 ## Research profile
 🎓 [Google Scholar](https://scholar.google.com/citations?user=fJyK3PEAAAAJ&hl=en) · 
