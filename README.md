@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 
 
-**Ronald Bentil *PhD candidate*: GABA signaling, metabolism and malaria transmission**
+**Ronald Bentil **PhD candidate*: GABA signaling, metabolism and malaria transmission**
 📍 USA · 🏫 University of Idaho
 
 · 📫 [email]
