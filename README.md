@@ -18,10 +18,9 @@ Here are some ideas to get you started:
 
 
 
-**Ronald Bentil **PhD candidate*: GABA signaling, metabolism and malaria transmission**
+**Ronald Bentil * PhD candidate**
 📍 USA · 🏫 University of Idaho
-
-· 📫 [email]
+· 📫 [bent4061@vandals.uidaho.edu]
 
 ## About
 I study the biology and physiology of Anopheles stephensi at the plant and human feeding interface to identify potential targets for novel vector and parasite control strategies. 
